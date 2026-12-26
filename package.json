@@ -1,0 +1,21 @@
+{
+  "name": "0-to-30-0848-mm-day-one-irrigation-engine-four-parameter-sets-a-cliff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "0 to 30.0848 mm/day: one irrigation engine, four parameter sets, a cliff — reproducible calculators & Insights report",
+  "license": "MIT",
+  "author": "TRANSCEND DATA LLC",
+  "scripts": {
+    "run": "node src/run_all.js",
+    "test": "node src/run_all.js"
+  },
+  "keywords": [
+    "Agriculture & Food",
+    "AG-02",
+    "trend",
+    "calculator",
+    "insights",
+    "open-data"
+  ]
+}

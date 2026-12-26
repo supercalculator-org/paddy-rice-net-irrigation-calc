@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-00046",
+  "article_key": "ag-02-threshold-irrigation-net-water-demand-case-23",
+  "title_en": "0 to 30.0848 mm/day: one irrigation engine, four parameter sets, a cliff",
+  "source_report": "https://www.supercalculator.top/insights/ag-02-threshold-irrigation-net-water-demand-case-23",
+  "chart_type": "bar",
+  "unit": "mm/day",
+  "labels": [
+    "safe 安全区",
+    "warning 临界区",
+    "critical 超限区",
+    "越界 BLOCK 边界"
+  ],
+  "values": [
+    0,
+    4.9296,
+    17.73,
+    30.0848
+  ],
+  "highlight_index": 3
+}
